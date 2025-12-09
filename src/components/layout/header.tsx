@@ -1,6 +1,7 @@
 "use client";
 
-import Link from 'next';
+import * as React from 'react';
+import Link from 'next/link';
 import { Footprints, ShoppingCart } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 
