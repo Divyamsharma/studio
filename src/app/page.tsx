@@ -21,8 +21,8 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center">
-          <h1 className="font-headline text-4xl font-bold md:text-6xl">
-            Step into the Night
+          <h1 className="font-headline text-4xl font-bold tracking-widest md:text-6xl">
+            WALK THE VOID.
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-primary-foreground/80">
             Discover exclusive footwear that defines your every stride. Unmatched
@@ -36,7 +36,7 @@ export default function Home() {
 
       <section className="py-12 md:py-20">
         <div className="container mx-auto px-4">
-          <h2 className="mb-8 text-center font-headline text-3xl font-bold md:text-4xl">
+          <h2 className="mb-8 text-center font-headline text-3xl font-bold tracking-wider md:text-4xl">
             Featured Collection
           </h2>
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">

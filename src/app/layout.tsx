@@ -6,7 +6,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'Midnight Strides',
+  title: 'Obsidian Walk',
   description: 'A multi-page e-commerce website for a shoe store.',
 };
 
