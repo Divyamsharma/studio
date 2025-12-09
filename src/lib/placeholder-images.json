@@ -1,3 +1,154 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Abstract image of shoes in a dark, moody setting",
+      "imageUrl": "https://images.unsplash.com/photo-1698429518320-16d2363ca09e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXJrJTIwc2hvZXxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark shoe"
+    },
+    {
+      "id": "shoe1_1",
+      "description": "Side view of the Nebula Racer",
+      "imageUrl": "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzY1MjE4MzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoe"
+    },
+    {
+      "id": "shoe1_2",
+      "description": "Top view of the Nebula Racer",
+      "imageUrl": "https://images.unsplash.com/photo-1564445511238-46ed31a31614?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxydW5uaW5nJTIwc2hvZSUyMHRvcHxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoe top"
+    },
+    {
+      "id": "shoe1_3",
+      "description": "Back view of the Nebula Racer",
+      "imageUrl": "https://images.unsplash.com/photo-1648087923964-f911caf49d9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaG9lJTIwYmFja3xlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe back"
+    },
+    {
+      "id": "shoe2_1",
+      "description": "Side view of the Astro Glide",
+      "imageUrl": "https://images.unsplash.com/photo-1698108223397-3d222e80d7ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGlmZXN0eWxlJTIwc25lYWtlcnxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lifestyle sneaker"
+    },
+    {
+      "id": "shoe2_2",
+      "description": "Angled view of the Astro Glide",
+      "imageUrl": "https://images.unsplash.com/photo-1670083947762-bb8efa0297a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbmVha2VyJTIwYW5nbGV8ZW58MHx8fHwxNzY1Mjc2ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker angle"
+    },
+    {
+      "id": "shoe2_3",
+      "description": "Detail of the Astro Glide sole",
+      "imageUrl": "https://images.unsplash.com/photo-1548801133-da353ebb1d97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG9lJTIwc29sZXxlbnwwfHx8fDE3NjUyMDA4OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe sole"
+    },
+    {
+      "id": "shoe3_1",
+      "description": "Side view of the Orbit Dunk",
+      "imageUrl": "https://images.unsplash.com/photo-1552346094-2931da8b4091?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball shoe"
+    },
+    {
+      "id": "shoe3_2",
+      "description": "Action shot of the Orbit Dunk",
+      "imageUrl": "https://images.unsplash.com/photo-1762860799648-0a957a2e51a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYXNrZXRiYWxsJTIwYWN0aW9ufGVufDB8fHx8MTc2NTIxODMxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball action"
+    },
+    {
+      "id": "shoe3_3",
+      "description": "Close up of the Orbit Dunk material",
+      "imageUrl": "https://images.unsplash.com/photo-1639572600664-28a2a01ce860?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaG9lJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjUyNzY4Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe texture"
+    },
+    {
+      "id": "shoe4_1",
+      "description": "Side view of the Galaxy Walker",
+      "imageUrl": "https://images.unsplash.com/photo-1698108223349-b7294efd901e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWZlc3R5bGUlMjBzaG9lfGVufDB8fHx8MTc2NTI3Njg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lifestyle shoe"
+    },
+    {
+      "id": "shoe4_2",
+      "description": "Pair of Galaxy Walkers",
+      "imageUrl": "https://images.unsplash.com/photo-1563433337461-5b65f0834f3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYWlyJTIwc2hvZXN8ZW58MHx8fHwxNzY1Mjc2ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pair shoes"
+    },
+    {
+      "id": "shoe4_3",
+      "description": "Heel detail of the Galaxy Walker",
+      "imageUrl": "https://images.unsplash.com/photo-1558682596-dea9bf84c219?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaG9lJTIwaGVlbHxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe heel"
+    },
+    {
+      "id": "shoe5_1",
+      "description": "Side view of the Comet Dash",
+      "imageUrl": "https://images.unsplash.com/photo-1739132268693-8ba353f0959c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydW5uaW5nJTIwc25lYWtlcnxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running sneaker"
+    },
+    {
+      "id": "shoe5_2",
+      "description": "Top down view of the Comet Dash",
+      "imageUrl": "https://images.unsplash.com/photo-1700853012811-ce0a42d2b6d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbmVha2VyJTIwdG9wfGVufDB8fHx8MTc2NTI3Njg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker top"
+    },
+    {
+      "id": "shoe5_3",
+      "description": "Sole of the Comet Dash",
+      "imageUrl": "https://images.unsplash.com/photo-1641687589434-a86e8de59855?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmVha2VyJTIwc29sZXxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker sole"
+    },
+    {
+      "id": "shoe6_1",
+      "description": "Side view of the Midnight Loafer",
+      "imageUrl": "https://images.unsplash.com/photo-1662308074084-8e2d73c353e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibGFjayUyMGxvYWZlcnxlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black loafer"
+    },
+    {
+      "id": "shoe6_2",
+      "description": "Angled front view of the Midnight Loafer",
+      "imageUrl": "https://images.unsplash.com/photo-1598934530235-afa2662917d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcmVzcyUyMHNob2V8ZW58MHx8fHwxNzY1MjAwNjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dress shoe"
+    },
+    {
+      "id": "shoe6_3",
+      "description": "Leather detail of the Midnight Loafer",
+      "imageUrl": "https://images.unsplash.com/photo-1716295177956-420a647c83ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjUyNzM3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather texture"
+    },
+    {
+      "id": "shoe7_1",
+      "description": "Side view of the Eclipse High-Top",
+      "imageUrl": "https://images.unsplash.com/photo-1721767642708-4b082d03334b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoaWdoLXRvcCUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY1Mjc0MTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "high-top sneaker"
+    },
+    {
+      "id": "shoe7_2",
+      "description": "Back of the Eclipse High-Top",
+      "imageUrl": "https://images.unsplash.com/photo-1648748571466-5822299fe9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmVha2VyJTIwYmFja3xlbnwwfHx8fDE3NjUyNzY4NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker back"
+    },
+    {
+      "id": "shoe7_3",
+      "description": "Laces of the Eclipse High-Top",
+      "imageUrl": "https://images.unsplash.com/photo-1537192490958-6371976c3e65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaG9lJTIwbGFjZXN8ZW58MHx8fHwxNzY1Mjc2ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe laces"
+    },
+    {
+      "id": "shoe8_1",
+      "description": "Side view of the Stardust Runner",
+      "imageUrl": "https://images.unsplash.com/photo-1716237442727-85739bd947a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21lbnMlMjBydW5uaW5nfGVufDB8fHx8MTc2NTI3Njg3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "womens running"
+    },
+    {
+      "id": "shoe8_2",
+      "description": "Pair of Stardust Runners",
+      "imageUrl": "https://images.unsplash.com/photo-1655318955720-7d7bd3808731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYWlyJTIwc25lYWtlcnN8ZW58MHx8fHwxNzY1Mjc2ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pair sneakers"
+    },
+    {
+      "id": "shoe8_3",
+      "description": "Detail of Stardust Runner fabric",
+      "imageUrl": "https://images.unsplash.com/photo-1612538498613-35c5c8d675c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NTE3NDQ3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric texture"
+    }
+  ]
 }
